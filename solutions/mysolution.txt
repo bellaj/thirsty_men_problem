@@ -74,7 +74,7 @@
         3. **Shorter Rounds**:
         - The game could be optimized by reducing the number of coin flips and rounds, thus shortening the overall duration of gameplay.
 
-### **5. Conclusion**
+### *5. Conclusion*
 
 The proposed smart contract-based solution offers a fair, transparent, and efficient method for resolving the Thirsty Men Problem. By leveraging blockchain technology, the system ensures impartiality in player eliminations and maintains engagement throughout the game. Additionally, its automated nature reduces the potential for bias and deadlock, making it a scalable and reliable solution for resource allocation problems in competitive environments.
 
