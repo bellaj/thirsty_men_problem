@@ -1,0 +1,86 @@
+THIRSTY MEN PROBLEM
+Proposed Solution: A Commitment-Based Protocol with Timeout
+
+Understanding the Problem
+
+This problem can be considered a distributed coordination problem involving multiple agents with different interests. Some guests may cooperate, while others may try to manipulate the process to obtain water or prevent others from receiving it.
+
+The main challenges are:
+
+Preventing multiple guests from claiming the same position.
+
+Preventing dishonest behavior and cup manipulation.
+
+Avoiding indefinite waiting (deadlock).
+
+Ensuring a fair selection process.
+
+Proposed Strategy
+
+I propose a commitment-based protocol combined with a timeout mechanism.
+
+Step 1: Unique Cup Identification
+
+Each guest receives one uniquely identified cup. The identity of the cup remains associated with its original owner, even if the cup is temporarily given to another guest.
+
+This prevents guests from claiming ownership of another person's cup.
+
+Step 2: Commitment Phase
+
+All participating guests must place their cups in a visible preparation area before the deadline.
+
+Once the commitment phase ends, the participating group is fixed. Guests who did not commit before the deadline are considered withdrawn from that round.
+
+Step 3: Random Position Assignment
+
+After the commitment phase, the positions are assigned randomly among the committed guests.
+
+Each guest has exactly one position, and no two guests can claim the same position.
+
+This prevents guests from gaining an advantage by racing to occupy the first or last position.
+
+Step 4: Final Arrangement
+
+The cups are arranged in a row according to their assigned positions.
+
+The first and last positions are the winning positions. The intermediate positions remain empty after the host pours the water.
+
+Step 5: Timeout and Recovery
+
+A predefined timeout is introduced to prevent indefinite waiting.
+
+If a guest refuses to complete the commitment phase, that guest is excluded from the current round.
+
+If the final arrangement cannot be completed within the deadline, the round is aborted and can be restarted.
+
+Handling Dishonest Behavior
+
+The protocol addresses several possible attacks:
+
+Multiple positions: Each guest is assigned only one unique position.
+
+Cup exchange: Cup identity and ownership remain unchanged after a transfer.
+
+Deliberate delay: The timeout prevents an indefinite waiting state.
+
+Position manipulation: Positions are assigned only after the commitment phase.
+
+Important Limitation
+
+There is a fundamental limitation in the original rules.
+
+If all N guests must place their cups before the host can pour, a single dishonest guest can refuse to place their cup indefinitely.
+
+No protocol can guarantee successful water distribution under this condition without an additional assumption or a modification of the rules.
+
+The timeout guarantees termination of the round, but it cannot force an uncooperative guest to participate.
+
+Therefore, excluding guests who fail to commit before the deadline is a necessary compromise if successful distribution must remain possible.
+
+Conclusion
+
+My proposed solution combines unique identification, commitment, random position assignment, and timeout-based recovery.
+
+It aims to provide fairness, prevent simple forms of manipulation, and avoid indefinite waiting.
+
+The key principle is that a distributed system should not wait forever for an uncooperative participant. It should have a clearly defined way to terminate or recover from an incomplete operation.
